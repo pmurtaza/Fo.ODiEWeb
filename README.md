@@ -17,4 +17,10 @@ Then open http://127.0.0.1:8093
 
 ## Hosting
 
-Served free with GitHub Pages from the `main` branch root: https://pmurtaza.github.io/Fo.ODiEWeb/
+Live on Cloudflare Pages (project `fo-odie-web`): https://fo-odie-web.pages.dev/
+
+The site is uploaded directly, not built from this repo, so redeploy after changing a page:
+
+```
+npx wrangler pages deploy <folder with index.html and menu.html> --project-name fo-odie-web --branch main
+```
