@@ -1,9 +1,9 @@
 # Fo.ODiEWeb
 
-Two scroll-driven pages for Fo.ODiE:
+Two scroll-driven pages for Jameel's Kitchen:
 
-- `index.html` — Fo.ODiE Smash (the smash-burger page)
-- `menu.html` — Fo.ODiE Menu (chai, Maggi, shake, chaat)
+- `index.html` — the smash-burger page
+- `menu.html` — the Jameel's Kitchen menu
 
 Each page is a single self-contained HTML file. Text, dishes and prices are sample content.
 
